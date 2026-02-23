@@ -52,12 +52,12 @@ const Banner = () => {
                     <button className='btn btn-lg border-2 border-black' onClick={handleButtonClick}>Get Resume</button>
                 </div></div>
                 <div v className='flex text-[20px] gap-x-6 max-w-max mx-auto lg:mx-0 '>
-                    <a onClick={handleButtonClick3} className='cursor-pointer' >
+                    <button onClick={handleButtonClick3} className='cursor-pointer' >
                         <FaGithub size={32} />  
-                    </a>
-                    <a onClick={handleButtonClick2}  className='cursor-pointer'>
+                    </button>
+                    <button onClick={handleButtonClick2}  className='cursor-pointer'>
                         <FaLinkedin size={32} />  
-                    </a>
+                    </button>
                 </div>
             </div>
           {/*  <div className='img lg:flex items-center justify-center lg:h-[500px] md:mx-20 mb-24 pb-14'>

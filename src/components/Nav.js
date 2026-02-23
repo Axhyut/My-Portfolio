@@ -1,6 +1,6 @@
 import React from 'react';
 import {BiHomeAlt} from 'react-icons/bi'
-import {BsClipboardData, BsBriefcase, BsChatSquareText, BsTools} from 'react-icons/bs'
+import {BsClipboardData, BsBriefcase, BsTools} from 'react-icons/bs'
 import {Link} from 'react-scroll'
 const Nav = () => {
   return (

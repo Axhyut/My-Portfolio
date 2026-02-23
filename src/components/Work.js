@@ -2,7 +2,6 @@ import React from 'react';
 import Img1 from '../assets/projec2.png'
 import Img2 from '../assets/project1.png'
 import Img3 from '../assets/Project4.png'
-import Img4 from '../assets/project5.jpg'
 
 
 const Work = () => {
@@ -26,9 +25,9 @@ const Work = () => {
             <div className='group-hover:bg-black/70 w-full h-full absolute z-40 transition-all duration-300'></div>
             <img className='group-hover:scale-125 transition-all duration-500' src={Img1} alt=''/>
             <div className='absolute -bottom-full left-12 group-hover:bottom-24 transition-all duration-500 z-40'>
-              <a className='text-3xl text-white underline decoration-rose-500' href='#'>Demo</a></div>
+              <button className='text-3xl text-white underline decoration-rose-500' onClick={handleButtonClick1}>Demo</button></div>
             <div className='absolute -bottom-full left-12 group-hover:bottom-14 transition-all duration-700 z-40'>
-              <a className='text-gradient underline decoration-white' href='#'>Code</a>
+              <button className='text-gradient underline decoration-white' onClick={handleButtonClick1}>Code</button>
             </div>
           </div>
           <div className='flex flex-col text-right sm:hidden'>
@@ -59,7 +58,7 @@ I have created a portfolio website using HTML, Tailwind CSS, and ReactJS. This w
             <div className='absolute -bottom-full left-12 group-hover:bottom-24 transition-all duration-500 z-40'>
               <a className='text-3xl text-white underline decoration-rose-500' href='https://resume-maker-dusky.vercel.app/'>Demo</a></div>
             <div className='absolute -bottom-full left-12 group-hover:bottom-14 transition-all duration-700 z-40'>
-              <a className='text-gradient underline decoration-white' href='https://github.com/Rituraj95/ResumeMaker'>Code</a>
+              <a className='text-gradient underline decoration-white' href='https://github.com/Axhyut/ResumeMaker'>Code</a>
             </div>
         </div>
         <div className='flex flex-col text-right sm:hidden'>

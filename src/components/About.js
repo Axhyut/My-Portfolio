@@ -6,7 +6,7 @@ import { FaHtml5, FaFigma, FaJs, FaCss3Alt, FaReact, FaBootstrap, FaUbuntu, FaDa
 import { SiMysql, SiAdobephotoshop, SiMui, SiTailwindcss } from "react-icons/si";
 
 const About = () => {
-  const[ref, inView] = useInView({
+  const[ref] = useInView({
     threshold:0.5,
   });
   return (

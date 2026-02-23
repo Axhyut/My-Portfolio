@@ -17,6 +17,7 @@ function Footer() {
                 
                 <a className="cursor-pointer w-[50px]" href='https://github.com/Axhyut'><AiFillGithub className='w-[40px] h-[40px]'/></a>
                 <a className="cursor-pointer w-[50px]" href='https://www.linkedin.com/in/achyut-in-react/'><AiFillLinkedin className='w-[40px] h-[40px]'/></a>
+                <a className="cursor-pointer w-[50px]" href='https://x.com/Achyut16423863'><AiFillTwitterCircle className='w-[40px] h-[40px]'/></a>
                 <a className="cursor-pointer w-[50px]" href='mailto:duttaachyutkrishna@gmail.com'><MdEmail className='w-[40px] h-[40px]'/></a>
 
               </div>
