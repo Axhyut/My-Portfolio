@@ -7,7 +7,7 @@ import { Link } from 'react-scroll';
 const Banner = () => {
     const handleButtonClick = () => {
 
-        window.open('https://drive.google.com/file/d/109MAjyl3PzvMBqFxJK5C62TJPzVWLkjQ/view?usp=sharing', '_blank');
+        window.open('https://drive.google.com/file/d/1i15A8N__53uUJAuhZ9t0owEMHN18h7wv/view?usp=drive_link', '_blank');
 
       };
       const handleButtonClick2 = () => {
